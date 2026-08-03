@@ -3,6 +3,7 @@
 # 域名后缀匹配
 DOMAIN-SUFFIX,suda.moe
 DOMAIN-SUFFIX,openzlib.link
+DOMAIN-SUFFIX,unraid.net
 
 # 使用CF的pt站点
 DOMAIN-SUFFIX,pttime.org
